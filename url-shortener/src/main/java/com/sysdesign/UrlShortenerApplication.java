@@ -1,4 +1,4 @@
-package com.sysdesign.urlshortener;
+package com.sysdesign;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
